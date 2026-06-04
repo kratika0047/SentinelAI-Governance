@@ -1,0 +1,17 @@
+.logo {
+  height: 64px;
+  margin: 16px;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.header-title {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+body {
+  background: #0f1117;
+}
